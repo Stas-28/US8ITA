@@ -309,7 +309,7 @@
 </header>
 
 <nav>
-    <a href="#software">Программы (6)</a>
+    <a href="#software">Программы (7)</a>
     <a href="#market">Барахолка (Куплю / Продам)</a>
     <a href="#forum">Форум и вопросы</a>
     <a href="#contacts">Контакты / QSL</a>
@@ -461,30 +461,90 @@
                 </div>
             </div>
         </div>
+
         <div class="prog-card">
-        <div class="prog-header">
-            <div class="prog-title-wrap">
-                <h3>6. HFPropCalc_US8ITA — Карта прохождения КВ по континентам и времени</h3>
-                <span class="prog-badge">Windows • Portable • ~12 МБ</span>
+            <div class="prog-header">
+                <div class="prog-title-wrap">
+                    <h3>6. HFPropCalc_US8ITA — Карта прохождения КВ по континентам и времени</h3>
+                    <span class="prog-badge">Windows • Portable • ~12 МБ</span>
+                </div>
+                <a href="https://github.com/Stas-28/US8ITA/releases/download/v1.0/HFPropCalc_US8ITA.zip" class="btn-download" target="_blank">Скачать (ZIP)</a>
             </div>
-            <a href="https://github.com/Stas-28/US8ITA/releases/download/v1.0/HFPropCalc_US8ITA.zip" class="btn-download" target="_blank">Скачать (ZIP)</a>
+            <div class="prog-body">
+                <div class="prog-desc">
+                    <p>Автономный планировщик прохождения коротких волн (160м – 10м) по континентам и времени суток (UTC). Рассчитывает максимально применимую частоту (МПЧ / MUF), дистанцию и точный азимут для поворота антенны из вашего QTH.</p>
+                    <ul>
+                        <li><strong>Личный профиль станции:</strong> ввод и локальное сохранение вашего позывного и 4- или 6-значного QTH-локатора.</li>
+                        <li><strong>Карта дня и ночи (Grey Line):</strong> визуализация терминатора и дуг большого круга до 9 регионов мира на любой час UTC и месяц.</li>
+                        <li><strong>Индекс солнечной активности SFI:</strong> загрузка актуальных данных с серверов NOAA / HamQSL в один клик или ручное моделирование (70–250).</li>
+                        <li><strong>Матрица диапазонов:</strong> цветная индикация открытия прохождения (ОТКР / СЛАБО / ЗАКРЫТО) для диапазонов от 160м до 10м.</li>
+                    </ul>
+                </div>
+                <div class="prog-screen">
+                    <img src="img/hfprop.png" alt="Скриншот HFPropCalc_US8ITA" onclick="openModal(this.src)">
+                    <span>Нажмите на скриншот для увеличения</span>
+                </div>
+            </div>
         </div>
-        <div class="prog-body">
-            <div class="prog-desc">
-                <p>Автономный планировщик прохождения коротких волн (160м – 10м) по континентам и времени суток (UTC). Рассчитывает максимально применимую частоту (МПЧ / MUF), дистанцию и точный азимут для поворота антенны из вашего QTH.</p>
-                <ul>
-                    <li><strong>Личный профиль станции:</strong> ввод и локальное сохранение вашего позывного и 4- или 6-значного QTH-локатора.</li>
-                    <li><strong>Карта дня и ночи (Grey Line):</strong> визуализация терминатора и дуг большого круга до 9 регионов мира на любой час UTC и месяц.</li>
-                    <li><strong>Индекс солнечной активности SFI:</strong> загрузка актуальных данных с серверов NOAA / HamQSL в один клик или ручное моделирование (70–250).</li>
-                    <li><strong>Матрица диапазонов:</strong> цветная индикация открытия прохождения (ОТКР / СЛАБО / ЗАКРЫТО) для диапазонов от 160м до 10м.</li>
-                </ul>
+
+        <!-- НОВАЯ 7-Я ПРОГРАММА -->
+        <div class="prog-card">
+            <div class="prog-header">
+                <div class="prog-title-wrap">
+                    <h3>7. US8ITA FT8 Suite — Цифровой FT8-трансивер для «Маламута»</h3>
+                    <span class="prog-badge">Windows • Portable • ~75 МБ</span>
+                </div>
+                <a href="https://github.com/Stas-28/US8ITA/releases/download/v1.0/US8ITA_FT8.zip" class="btn-download" target="_blank">Скачать (ZIP)</a>
             </div>
-            <div class="prog-screen">
-                <img src="img/hfprop.png" alt="Скриншот HFPropCalc_US8ITA" onclick="openModal(this.src)">
-                <span>Нажмите на скриншот для увеличения</span>
+            <div class="prog-body">
+                <div class="prog-desc">
+                    <p>Полноценный FT8-трансивер с собственным DSP-ядром, CAT-управлением, водопадом спектра и автоматическим ведением QSO. Разработан специально для трансивера <strong>«Маламут»</strong>, но работает с любым CAT-совместимым трансивером (Kenwood TS-2000, Icom, Yaesu).</p>
+                    <ul>
+                        <li><strong>Собственное ядро FT8:</strong> кодирование/декодирование CPFSK 8-FSK по стандарту WSJT-X, без зависимости от сторонних программ.</li>
+                        <li><strong>CAT-управление трансивером:</strong> автопереключение частоты, режима USB-D и PTT через COM-порт (протокол Kenwood).</li>
+                        <li><strong>Автовыбор слота:</strong> программа сама переключается между чётным/нечётным 15-секундным слотом в зависимости от корреспондента.</li>
+                        <li><strong>NTP-синхронизация:</strong> автоматическая коррекция времени через интернет (точность &lt; 0.5 с) — критично для FT8.</li>
+                        <li><strong>Два журнала:</strong> отдельный список CQ-вызовов и общий журнал всех декодированных сообщений.</li>
+                        <li><strong>Состояние QSO:</strong> программа «держит» текущего корреспондента и не переключается на других до завершения связи.</li>
+                        <li><strong>Loopback-тест:</strong> проверка работоспособности ядра без выхода в эфир — генерирует сигнал, добавляет шум и декодирует его сама.</li>
+                        <li><strong>Экспорт в ADIF:</strong> автоматическое сохранение QSO в файл <code>ft8_log.adi</code> для импорта в LoTW, eQSL, QRZ.com.</li>
+                        <li><strong>Водопад 0–3000 Гц:</strong> цветная карта спектра с кликом ЛКМ/ПКМ для установки частот RX/TX.</li>
+                    </ul>
+                </div>
+                <div class="prog-screen">
+                    <img src="img/ft8.png" alt="Скриншот US8ITA FT8 Suite" onclick="openModal(this.src)">
+                    <span>Нажмите на скриншот для увеличения</span>
+                </div>
+            </div>
+
+            <div class="wiring-box">
+                <div class="wiring-title">Схема подключения трансивера «Маламут» к ПК для работы в FT8:</div>
+                <div class="wiring-grid">
+                    <div class="wiring-col">
+                        <div style="color:#d97706; font-weight:bold; margin-bottom:6px;">1. Аудио (RX — приём)</div>
+                        <div style="margin-bottom:5px;">• <strong>Выход трансивера</strong> (LINE OUT / PHONES) ➔ <strong>Line In / Mic In ПК</strong></div>
+                        <div>• Уровень сигнала: <strong>-12 … -20 дБ</strong> на водопаде (зелёно-жёлтые полосы)</div>
+                    </div>
+                    <div class="wiring-col">
+                        <div style="color:#0284c7; font-weight:bold; margin-bottom:6px;">2. Аудио (TX — передача)</div>
+                        <div style="margin-bottom:5px;">• <strong>Выход ПК</strong> (Line Out / Headphones) ➔ <strong>DATA IN / MIC IN трансивера</strong></div>
+                        <div>• Тон TX: <strong>1200–1500 Гц</strong> (оптимально для фильтров)</div>
+                    </div>
+                    <div class="wiring-col">
+                        <div style="color:#16a34a; font-weight:bold; margin-bottom:6px;">3. CAT-управление (COM-порт)</div>
+                        <div style="margin-bottom:5px;">• USB-COM адаптер (CH340 / CP2102 / FT232)</div>
+                        <div style="margin-bottom:5px;">• Скорость: <strong>115200 бод</strong> (8N1)</div>
+                        <div>• Протокол: <strong>Kenwood TS-2000</strong></div>
+                    </div>
+                    <div class="wiring-col">
+                        <div style="color:#7c3aed; font-weight:bold; margin-bottom:6px;">4. Настройка программы</div>
+                        <div style="margin-bottom:5px;">• Введите <strong>позывной</strong> и <strong>QTH</strong> в правой панели</div>
+                        <div style="margin-bottom:5px;">• Нажмите <strong>«Loopback тест»</strong> для проверки ядра</div>
+                        <div>• Режим трансивера: <strong>USB-D</strong> (Data USB)</div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
     </section>
 
     <section id="market">
@@ -502,7 +562,7 @@
     <section id="forum">
         <h2>Форум и обсуждение программ US8ITA</h2>
         <div class="section-card">
-            <p style="margin-top:0; color:var(--text-muted);">Вопросы по работе калькуляторов антенн, аппаратного журнала HamLog, настройке MFSK-пейджера и предложения по новым функциям:</p>
+            <p style="margin-top:0; color:var(--text-muted);">Вопросы по работе калькуляторов антенн, аппаратного журнала HamLog, настройке MFSK-пейджера, FT8-трансивера и предложения по новым функциям:</p>
             <div class="cbox-wrap">
                 <iframe src="https://www5.cbox.ws/box/?boxid=969154&boxtag=YttyhH" width="100%" height="450" allowtransparency="yes" allow="autoplay" frameborder="0" marginheight="0" marginwidth="0" scrolling="auto"></iframe>
             </div>
