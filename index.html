@@ -309,7 +309,7 @@
 </header>
 
 <nav>
-    <a href="#software">Программы (7)</a>
+    <a href="#software">Программы (8)</a>
     <a href="#market">Барахолка (Куплю / Продам)</a>
     <a href="#forum">Форум и вопросы</a>
     <a href="#contacts">Контакты / QSL</a>
@@ -487,7 +487,7 @@
             </div>
         </div>
 
-        <!-- НОВАЯ 7-Я ПРОГРАММА -->
+        <!-- 7-Я ПРОГРАММА -->
         <div class="prog-card">
             <div class="prog-header">
                 <div class="prog-title-wrap">
@@ -541,6 +541,57 @@
                         <div style="margin-bottom:5px;">• Введите <strong>позывной</strong> и <strong>QTH</strong> в правой панели</div>
                         <div style="margin-bottom:5px;">• Нажмите <strong>«Loopback тест»</strong> для проверки ядра</div>
                         <div>• Режим трансивера: <strong>USB-D</strong> (Data USB)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- НОВАЯ 8-Я ПРОГРАММА -->
+        <div class="prog-card">
+            <div class="prog-header">
+                <div class="prog-title-wrap">
+                    <h3>8. RadioRepeater_US8ITA — Узкополосный аудио-анализатор и ретранслятор</h3>
+                    <span class="prog-badge">Windows • Portable • ~35 МБ</span>
+                </div>
+                <a href="https://github.com/Stas-28/US8ITA/releases/download/v1.0/RadioRepeater.zip" class="btn-download" target="_blank">Скачать (ZIP)</a>
+            </div>
+            <div class="prog-body">
+                <div class="prog-desc">
+                    <p>Специализированная утилита для визуализации звукового спектра («водопада»), записи узкого участка частот с фильтрацией шумов и повторной передачи сигнала обратно в эфир. Идеально подходит для отладки радиопейджеров, систем телеметрии и цифровых протоколов (AFSK, FSK, POCSAG).</p>
+                    <ul>
+                        <li><strong>Спектроанализатор и «Водопад» (0–4000 Гц):</strong> высокоскоростная отрисовка спектра эфира в реальном времени с плавной настройкой масштаба.</li>
+                        <li><strong>Узкополосный фильтр на графике:</strong> перетаскиваемая зелёная область для выделения нужных частот (например, 1100–2300 Гц) — цифровой фильтр Баттерворта 6-го порядка вырезает все лишние шумы за пределами выбранной полосы.</li>
+                        <li><strong>Автозапись по шумодаву (Squelch):</strong> красная линия порога на графике автоматически запускает запись при появлении сигнала с захватом преамбулы (кольцевой предбуфер 0.3 с).</li>
+                        <li><strong>Управление передачей (VOX и CAT):</strong> встроенный генератор пилот-тона (с плавным нарастанием) для надёжного открытия VOX портативных раций или прямое PTT-управление трансивером <strong>«Маламут»</strong> по COM-порту (Kenwood / Yaesu).</li>
+                        <li><strong>Работа с WAV и усиление TX:</strong> экспорт и загрузка чистых отфильтрованных пакетов в 16-бит <code>.wav</code> и точная регулировка выходного уровня модуляции.</li>
+                    </ul>
+                </div>
+                <div class="prog-screen">
+                    <img src="img/repeater.png" alt="Скриншот RadioRepeater_US8ITA" onclick="openModal(this.src)">
+                    <span>Нажмите на скриншот для увеличения</span>
+                </div>
+            </div>
+
+            <div class="wiring-box">
+                <div class="wiring-title">Подключение и настройка для работы в эфире (Quansheng / Baofeng и трансивер «Маламут»):</div>
+                <div class="wiring-grid">
+                    <div class="wiring-col">
+                        <div style="color:#d97706; font-weight:bold; margin-bottom:6px;">1. Портативные рации (VOX)</div>
+                        <div style="margin-bottom:5px;">• Подключение через кабель <strong>Kenwood K1</strong> в аудиовход/выход ПК</div>
+                        <div style="margin-bottom:5px;">• Включить <strong>VOX</strong> на рации (уровень 1–2)</div>
+                        <div>• В программе выбрать режим <strong>VOX (Пилот-тон 1200 Гц, 350 мс)</strong></div>
+                    </div>
+                    <div class="wiring-col">
+                        <div style="color:#0284c7; font-weight:bold; margin-bottom:6px;">2. Трансивер «Маламут» (CAT)</div>
+                        <div style="margin-bottom:5px;">• Подключение по USB (USB Audio + виртуальный COM-порт)</div>
+                        <div style="margin-bottom:5px;">• Протокол CAT: <strong>Kenwood</strong> или <strong>Yaesu FT-817/857</strong></div>
+                        <div>• Скорость: <strong>57600 / 115200 бод</strong>, режим <strong>USB-D</strong></div>
+                    </div>
+                    <div class="wiring-col">
+                        <div style="color:#16a34a; font-weight:bold; margin-bottom:6px;">3. Настройка фильтра и уровней</div>
+                        <div style="margin-bottom:5px;">• Выделите зелёной рамкой только полосу полезного пакета</div>
+                        <div style="margin-bottom:5px;">• Выставьте красную линию <strong>Squelch</strong> чуть выше шумов</div>
+                        <div>• Подстройте громкость выхода регулятором <strong>Усиление TX</strong></div>
                     </div>
                 </div>
             </div>
